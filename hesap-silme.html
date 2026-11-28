@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Sudoku Premium hesabı ve ilişkili verilerin silinmesi için talep oluşturma sayfası.">
+  <meta name="theme-color" content="#12668c">
+  <title>Hesabımı Sil | Sudoku Premium</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17384d;background:#f2f8fb}
+    *{box-sizing:border-box}
+    body{margin:0;line-height:1.65}
+    .wrap{max-width:780px;margin:0 auto;padding:32px 18px 56px}
+    header{background:linear-gradient(125deg,#0a486b,#1680a6);color:white;padding:32px 24px;border-radius:22px;margin-bottom:20px}
+    header small{font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#d2f4ff}
+    header h1{font-size:clamp(25px,6vw,36px);line-height:1.2;margin:12px 0}
+    header p{margin:0;color:#e3f6ff}
+    main{background:white;border:1px solid #dbeaf1;border-radius:20px;padding:26px 24px;box-shadow:0 4px 22px rgba(16,61,83,.06)}
+    h2{color:#145775;font-size:20px;margin:22px 0 8px}
+    h2:first-child{margin-top:0}
+    p{margin:9px 0}
+    ol,ul{padding-left:22px}
+    li{margin:7px 0}
+    .cta{display:inline-block;background:#126f96;border-radius:12px;color:white;text-decoration:none;font-weight:750;padding:13px 18px;margin:14px 0 8px}
+    .cta:focus,.cta:hover{background:#075779}
+    .hint{padding:14px 16px;background:#edf7fc;border:1px solid #cdeaf5;border-radius:12px;margin:14px 0}
+    a{color:#116b94}
+    address{font-style:normal;font-weight:700;overflow-wrap:anywhere}
+    footer{text-align:center;color:#567386;font-size:13px;padding-top:20px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <small>Can tasarım · Sudoku Premium</small>
+      <h1>Hesabımı ve Verilerimi Sil</h1>
+      <p>Sudoku Premium hesabınızı ve bağlı bulut oyun verilerinizi oyuna giriş yaparak kendiniz silebilirsiniz; destek e-postası göndermeniz gerekmez.</p>
+    </header>
+    <main>
+      <h2>1. Hesabımı kendim nasıl silebilirim?</h2>
+      <ol>
+        <li>Aşağıdaki düğmeyle Sudoku Premium'un güncel sürümünü açın.</li>
+        <li>Silmek istediğiniz hesapla giriş yapın.</li>
+        <li><strong>Menü → Profilim → Hesabımı kalıcı olarak sil</strong> yolunu izleyin.</li>
+        <li>Kalıcı silme uyarısını onaylayın; istenirse şifrenizi veya Google hesabınızı yeniden doğrulayın.</li>
+        <li>Başarılı işlem sonunda Sudoku hesabınız ve Firebase'deki oyuncu kayıtlarınız silinir, oturumunuz kapanır.</li>
+      </ol>
+      <p><a class="cta" href="index-v572.html">🗑️ Oyunda hesabımı sil</a></p>
+      <div class="hint"><strong>Dikkat:</strong> Bu işlem geri alınamaz. İşlem öncesinde ekranı okuduğunuzdan emin olun. İşlem başarısız olursa destek için <a href="mailto:dundarakkurt@gmail.com?subject=Sudoku%20Premium%20-%20Hesap%20Silme%20Destek">e-posta gönderebilirsiniz</a>; şifrelerinizi veya doğrulama kodlarını paylaşmayın.</div>
+      <h2>2. Hangi veriler silinir?</h2>
+      <p>Oyundaki kalıcı silme işlemi başarıyla tamamlandığında silinen veriler:</p>
+      <ul>
+        <li>Firebase Authentication ile ilişkili uygulama hesabı ve giriş kaydı,</li>
+        <li>Bulutta tutulan oyuncu profili ve kayıtlı Sudoku ilerlemesi,</li>
+        <li>Altın, yıldız, XP, başarımlar, tamamlanan bulmacalar ve günlük görev kayıtları,</li>
+        <li>Bulutta bulunan tema ve oyun ayarları.</li>
+      </ul>
+      <p>Yalnızca cihazınızda tutulan yerel kayıtlar (örneğin tarayıcı depolaması), cihazınızdan ayrıca temizlenmeyi gerektirebilir. Uygulama hesabının silinmesi Google hesabınızın kendisini silmez.</p>
+      <h2>3. Hangi veriler saklanabilir?</h2>
+      <p>Hesap silme işlevi Firebase Authentication kullanıcı hesabını ve Firestore oyuncu belgesini siler. Gelecekte ayrı tutulan ödeme kayıtları gibi yasal olarak saklanması gereken kayıtlar bu işlemin dışında kalabilir; bu tür kayıtlar kullanılmaya başlanmadan önce açıklamalar güncellenecektir.</p>
+      <h2>4. Ne kadar sürer?</h2>
+      <p>Oyunda kimliğinizi doğrulayıp silme işlemini onayladığınızda hesap silme işlemi otomatik başlatılır. İnternet veya yetki sorunu olursa ekranda hata mesajı gösterilir; böyle bir durumda destek bağlantısını kullanabilirsiniz.</p>
+      <h2>5. Misafir hesapları</h2>
+      <p>Misafir hesabınız varsa oyun içindeki Profilim bölümünden silme işlemi başlatabilirsiniz. Uzun süredir oturum açılmamış hesaplarda Firebase yeniden giriş isteyebilir.</p>
+      <h2>6. Daha fazla bilgi</h2>
+      <p><a href="gizlilik-politikasi.html">Sudoku Premium Gizlilik Politikası</a></p>
+    </main>
+    <footer>Sudoku Premium · Can tasarım · Hesap ve veri silme</footer>
+  </div>
+</body>
+</html>
